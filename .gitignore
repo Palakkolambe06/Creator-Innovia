@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.creatorinnovia-local.json
+*.log
+
+.pytest_cache/
+
+*.py.bak
